@@ -19,4 +19,4 @@ CasparCG Client can also be used to control ATEM Live Production Switchers and s
 
 <a name="license" />
 ## What license is the software distributed under?
-CasparCG Client is distributed under the GNU General Public License GPLv3 or higher, see [LICENSE](https://raw.githubusercontent.com/CasparCG/Client/master/LICENSE) for details..
+CasparCG Client is distributed under the GNU General Public License GPLv3 or higher, see [LICENSE](https://raw.githubusercontent.com/CasparCG/Client/master/LICENSE) for details...
