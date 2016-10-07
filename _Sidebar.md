@@ -4,6 +4,7 @@ CasparCG Client
 ===============
 
 - [[Home]]
+- [[Preferences]]
 - [[Gallery]]
 - [[FAQ]]
 
