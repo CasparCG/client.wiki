@@ -1,4 +1,4 @@
-[[[images/ccgc-main.png]]](https://github.com/CasparCG/Client)
+[[[images/ccgc-main.png]]](https://github.com/CasparCG/Client/wiki)
 
 1. <a href="#whatis">What Is CasparCG Client?</a>
 2. <a href="#whatfor">What Is CasparCG Client For?</a>
