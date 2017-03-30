@@ -1,4 +1,4 @@
-# Genereal
+# General
 ## Startup
 ## Appearance
 ## Library
