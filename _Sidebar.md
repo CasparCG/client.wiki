@@ -8,6 +8,11 @@ CasparCG Client
 - [[Gallery]]
 - [[FAQ]]
 
+### Remote Control
+
+- [[OSC]]
+- [[GPI]]
+
 ### Resources
 
 - [Project Activity](https://github.com/CasparCG/Client/graphs/contributors)
